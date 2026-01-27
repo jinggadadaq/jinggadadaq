@@ -26,7 +26,7 @@
 
 ###
 
-<p align="left">I'm from Purbalingga<br><br>- 🔭 I’m working as ID-Networkers<br>- 📚 I am currently learning about the world of cloud computing</p>
+<p align="left">I'm Jingga Adi Saputra from Purbalingga<br><br>- 🔭 I’m working as ID-Networkers<br>- 📚 I am currently learning about the world of cloud computing</p>
 
 ###
 
